@@ -1,0 +1,14 @@
+# Block datasets (Too heavy for GitHub)
+*.csv
+*.zip
+*.json
+
+# Block serialized models
+*.pkl
+*.h5
+
+# Python environment & cache
+__pycache__/
+.ipynb_checkpoints/
+.env
+venv/
